@@ -213,17 +213,17 @@ No se requieren librerías externas (solo se usa el módulo estándar datetime)
 ### Cómo ejecutar
 ```Markdown
 # Clonar el repositorio
-git clone https://github.com/JuanPabloVelezArroyave/SistemaPrestamosEquipos.git
+git clone https://github.com/JuanPabloVelezArroyave/SistemaIntegrador.git
 
 # Navegar al directorio del proyecto
-cd GA1-220501093-04-AA1-EV04-Fundamentos-Python
+cd ProyectoIntegrador
 
 # Ejecutar los talleres
-python 02_talleres_practica/taller_clases.py
-python 02_talleres_practica/taller_encapsulacion.py
+python 02_talleres_practica/tallerClasesObjetos.py
+python 02_talleres_practica/tallerEncapsulacion.py
 
 # Ejecutar el reto integrador
-python 03_reto_integrador/prestamos_equipos.py
+python 03_reto_integrador/prestamosEquipos.py
 ```
 
 ### 🧠 Reflexión Personal sobre el Aprendizaje
